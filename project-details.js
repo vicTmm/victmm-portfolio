@@ -22,12 +22,12 @@ export const projectDetails = {
  talentos: {
   name: 'Talentos Paraquett', subtitle: 'Um ponto de encontro entre profissionais e a escola.',
   paragraphs: [
-   'O Talentos Paraquett é o banco de talentos do Colégio Paraquett. A página apresenta o processo de candidatura e reúne as informações de profissionais interessados em trabalhar na instituição.',
+   'O Talentos Paraquett é o banco de talentos do Colégio Paraquett. A página reúne as vagas abertas e permite tanto se candidatar a uma vaga específica quanto cadastrar o currículo para futuras oportunidades.',
    'O cadastro é dividido em etapas: dados pessoais, perfil e interesses profissionais, e envio do currículo. O fluxo organiza formação, experiência e disponibilidade para futuras oportunidades, com uma experiência adaptada ao celular.'
   ],
-  technologies: ['Nuxt', 'Vue', 'TypeScript'], note: 'Capturas da página pública de candidatura.',
-  images: [screen('talentos-inicio.png', 'Apresentação do banco de talentos'), screen('talentos-cadastro.png', 'Formulário de candidatura'), screen('talentos-mobile.png', 'Experiência no celular', true)],
-  url: 'https://talentos-pi.vercel.app/trabalhe-conosco', linkLabel: 'Visitar site',
+  technologies: ['Nuxt', 'Vue', 'TypeScript'], note: 'Capturas do site público em dezembro de 2026.',
+  images: [screen('talentos-inicio.png', 'Apresentação do banco de talentos'), screen('talentos-vaga.png', 'Detalhes de uma vaga de estágio'), screen('talentos-cadastro.png', 'Cadastro de currículo'), screen('talentos-mobile.png', 'Experiência no celular', true)],
+  url: 'https://www.colegioparaquett.com/talentos/trabalhe-conosco', linkLabel: 'Visitar site',
  },
  oferta: {
   name: 'Oferta Re', subtitle: 'A operação de resseguro organizada do início à resposta do mercado.',

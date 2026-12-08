@@ -19,7 +19,7 @@ As quatro novas capas são SVGs independentes de 1200 × 700, com textos e desen
 
 - Papaia: `gallery/papaia-*.png`, capturas refeitas em 08/12/2026 no modo demonstração do checkout local de `papaia-software/papaia-app` (revisão `f410be6`). Mostram início, pacientes e financeiro com dados fictícios.
 - Oferta Re: `gallery/oferta-*.jpg`, capturas de `vicTmm/oferta-re/docs/design/` (portal-propostas-desktop, oferta-re-ofertas, oferta-re-contatos e oferta-re-consulta). Dados de demonstração.
-- Talentos: `gallery/talentos-*.png`, capturas da página pública `https://talentos-pi.vercel.app/trabalhe-conosco` em desktop e celular. Formulário vazio; nenhuma candidatura enviada.
+- Talentos: `gallery/talentos-*.png`, capturas de 08/12/2026 do [site do Colégio Paraquett](https://www.colegioparaquett.com/talentos/trabalhe-conosco). Mostram a apresentação em desktop e celular, uma página de vaga e o cadastro de currículo com os campos vazios.
 - InsurMinds: `gallery/insurminds-*.png`, capturas do checkout `C:/Projetos/i2a2-desafio-final/tmp/ui/`. Apólices fictícias, pré-preenchidas para demonstração.
 - Vinky: `gallery/vinky-*.png`, aplicativo Flutter compilado do checkout `C:/Projetos/rewards-app`. Entrada, login demo e cadastro vazio. O acesso demo não abriu as áreas autenticadas nesta sessão; a galeria não representa os painéis internos.
 - Clima Seguro: `gallery/clima-*.png`, aplicativo Streamlit do checkout `C:/Projetos/i2a2-desafio5`, cenário Granizo com clientes fictícios. Alertas gerados pelo modelo local, sem chamadas de IA nem envio externo. `clima-seguro-cover.svg` é uma capa editorial própria, não uma captura de tela.
