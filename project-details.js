@@ -5,7 +5,7 @@ export const projectDetails = {
   name: 'Papaia', subtitle: 'A rotina do consultório e o cuidado entre consultas, conectados.',
   paragraphs: [
    'O Papaia é uma plataforma para nutricionistas materno-infantis que reúne agenda, pacientes, anamnese e gestão financeira. A proposta é organizar a rotina do consultório e manter o acompanhamento próximo das famílias em um só lugar.',
-   'No Conta Comigo, as famílias registram refeições, fotos e observações, enquanto o profissional acompanha a evolução e comenta os registros. O produto também organiza questionários pré-consulta e orientações por fase da vida.'
+   'No Cultiva, as famílias registram refeições, fotos e observações, enquanto o profissional acompanha a evolução e comenta os registros. O produto também organiza questionários pré-consulta e orientações por fase da vida.'
   ],
   technologies: ['Vue 3', 'TypeScript', 'Tailwind CSS', 'PostgreSQL'], note: 'Telas da aplicação em demonstração, com dados fictícios.',
   images: [screen('papaia-inicio.png', 'Visão geral do consultório'), screen('papaia-pacientes.png', 'Organização dos pacientes'), screen('papaia-financeiro.png', 'Gestão financeira')],

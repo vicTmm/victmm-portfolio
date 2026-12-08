@@ -17,7 +17,7 @@ As quatro novas capas são SVGs independentes de 1200 × 700, com textos e desen
 
 ## Galerias de produto (16/11/2026)
 
-- Papaia: `gallery/papaia-*.png`, capturas de demonstração do checkout `C:/Projetos/papaia-app/papaia-app/public/images/site/` (início, pacientes e financeiro).
+- Papaia: `gallery/papaia-*.png`, capturas refeitas em 08/12/2026 no modo demonstração do checkout local de `papaia-software/papaia-app` (revisão `f410be6`). Mostram início, pacientes e financeiro com dados fictícios.
 - Oferta Re: `gallery/oferta-*.jpg`, capturas de `vicTmm/oferta-re/docs/design/` (portal-propostas-desktop, oferta-re-ofertas, oferta-re-contatos e oferta-re-consulta). Dados de demonstração.
 - Talentos: `gallery/talentos-*.png`, capturas da página pública `https://talentos-pi.vercel.app/trabalhe-conosco` em desktop e celular. Formulário vazio; nenhuma candidatura enviada.
 - InsurMinds: `gallery/insurminds-*.png`, capturas do checkout `C:/Projetos/i2a2-desafio-final/tmp/ui/`. Apólices fictícias, pré-preenchidas para demonstração.
